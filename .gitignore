@@ -1,0 +1,34 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+keko_config.json
+mcp_conectores.json
+.claude/
+
+# Certificados (la CA local y su clave nunca se publican)
+certs/
+*.pem
+*.key
+*.crt
+*.der
+*.pfx
+
+# Datos personales: historial, memoria/vault y notas
+data/
+memoria/
+keko_historial_local.json
+
+# Voz: entorno y modelos (pesan más de 1 GB)
+voz/
+*.onnx
+*.bin
+
+# Registros, respaldos y temporales
+logs/
+*.log
+static_backup/
+diseno/
+__pycache__/
+*.pyc
+.venv/

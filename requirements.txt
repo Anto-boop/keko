@@ -1,0 +1,6 @@
+# El servidor de Keko (keko.py) usa solo la librería estándar de Python 3.13 o superior.
+# Estas dependencias son para la voz local y el HTTPS de la red local.
+# Lo normal es instalarlas con instalar_voz.ps1, que crea un entorno aparte en voz/.venv.
+faster-whisper==1.2.1
+kokoro-onnx==0.4.7
+cryptography==50.0.2
